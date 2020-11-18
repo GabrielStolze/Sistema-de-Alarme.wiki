@@ -20,5 +20,6 @@ Esse projeto tem como objetivo desenvolver um Sistema de Alarme Residencial util
 * Protoboard
 
 ### Simulação Montagem
-
+![Simulação](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/esquema.PNG?raw=true)
 ### Fluxograma
+![Fluxograma](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/Diagrama%20em%20branco.png?raw=true)
