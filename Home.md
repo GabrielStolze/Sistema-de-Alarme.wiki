@@ -1,5 +1,14 @@
 # Projeto - Objetos Inteligentes Conectados
 
+Universidade Presbiteriana Mackenzie - Curso: Sistemas de Informação <br/>
+Projeto apresentado à disciplina de Objetos Inteligentes Conectados no segundo semestre de 2020, ministrada pelo Professor Willian Franca Costa.
+
+### Alunos:
+
+Gabriel Pereira Stolze /
+Luiz Guilherme Genuino
+<br/> Turma: 5K 
+
 ## Sistema de Alarme
 
 ### Descrição
