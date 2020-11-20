@@ -34,3 +34,11 @@ Esse projeto tem como objetivo desenvolver um Sistema de Alarme Residencial util
 ![Fluxograma](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/Diagrama%20em%20branco.png?raw=true)
 
 ### Resultado Final
+
+![Esquema de montagem utilizando Arduino Uno, Node MCU, Teclado Matricial, Micro Servo, Display LCD I2C, Sensor PIR, Buzzer, Led, Protoboard e Jumpers conectados](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/git_esquema.png?raw=true)
+
+![Figura 14. Parte frontal do protótipo feito com caixa de sapato, Display Lcd I2C e Teclado Matricial](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/git_frente.jpg?raw=true)
+
+![Figura 15. Parte lateral do protótipo, Micro Servo é utilizado para simular fechadura ou trava](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/git_lateral.jpg?raw=true)
+
+![Figura 16. Parte traseira do protótipo, Sensor PIR é instalado para captar movimentos](https://github.com/GabrielStolze/Sistema-de-Alarme/blob/main/git_fundo.jpg?raw=true)
